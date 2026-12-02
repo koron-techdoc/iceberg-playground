@@ -18,5 +18,7 @@ ACID特性を満たすのは容易だし、JSONやAVROの表現が不要にな�
 DuckDBではducklake拡張を導入すればDuckLake機能が使える。
 バックエンドとしては SQLite, DuckDB, PostgreSQL が選択可能。
 
-MotherDuckはducklakeベースなんだけど、
+MotherDuckはDuckLakeをベースにしたマネージドサービス。
+
+MoraineはDuckLakeベースなんだけど、
 バックエンドにRDBMSではなくSlateDBというKVSを使うもの。
