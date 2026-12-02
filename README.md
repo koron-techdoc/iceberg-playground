@@ -8,6 +8,7 @@ Title                                                                   |Date   
 [Glue Iceberg カタログとは](./glue-iceberg-catalog)                     |2026-10-28 |Done
 [S3 TablesとDuckDBの理解](./s3tables+duckdb)                            |2026-07-08 |Done
 [DuckDB拡張から見るIceberg](./duckdb-extension)                         |2026-11-11 |WIP
+[AWS Athena のお試し](./athena-first-trial)                             |2026-11-25 |Done
 
 ## Future topics
 
